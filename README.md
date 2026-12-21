@@ -1,5 +1,7 @@
 # WebGPU Agent
 
+![演示：离线加载主模型并流式回答](docs/demo.gif)
+
 在浏览器中运行的端侧大语言模型对话应用：**模型权重、推理计算与流式输出全部在本机完成，不经过任何后端，也不需要向服务器发送数据**。
 
 基于 [Transformers.js](https://github.com/huggingface/transformers.js) 官方 WebGPU 示例改造，换用了更适合端侧中文问答的 LFM2.5-350M-Instruct，并把模型权重、ONNX Runtime WASM 运行时和 MathJax 全部本地化，做到**断网可用**。
